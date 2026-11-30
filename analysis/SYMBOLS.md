@@ -1,6 +1,6 @@
 # libJNIEncrypt.so — Signing Symbol Table
 
-Extracted from memory dump of Lalamove driver app (ARM64, Android 16).
+Extracted from memory dump of ijimisama driver app (ARM64, Android 16).
 Library protected by SecShell/IJM packer — `.text` encrypted on disk, decrypted in anonymous mmap at runtime.
 Dump obtained via `/proc/pid/mem` kernel read (undetectable).
 
