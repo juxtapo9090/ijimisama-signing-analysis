@@ -1,8 +1,3 @@
-# Reverse Engineering Task: Understanding My App's Request Signing
-
-## Context — what I'm building and why
-
-I'm a Lalamove delivery rider in Malaysia. I'm building a **personal rider assistant** — a private, local-only dashboard that reads my own phone's network traffic to show me order listings in a clearer format than the official app provides. The dashboard runs on my home computer, reads from my own phone via USB, and never touches anyone else's device or account.
 
 **What works today (Phase 1 — read-only, fully operational):**
 - My rooted Android phone captures its own network traffic (tcpdump on my own device)
@@ -13,7 +8,7 @@ I'm a Lalamove delivery rider in Malaysia. I'm building a **personal rider assis
 - Everything is local — no data leaves my machine, no requests are sent, pure observation of my own traffic
 
 **What I want to understand (Phase 3 — future, not built yet):**
-- The official app has a slide-to-accept gesture. I want to eventually build a one-click equivalent on my dashboard — sending the same request my phone would send, from my own device, using my own authenticated session
+- The app has a slide-to-accept gesture. I want to eventually build a one-click equivalent on my dashboard — sending the same request my phone would send, from my own device, using my own authenticated session
 - To do that, I need to understand how my app signs its API requests, so I can reproduce the same signing my own app does
 - This is my own account, my own phone, my own session — I'm not impersonating another user or accessing anyone else's data
 
